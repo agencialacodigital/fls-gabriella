@@ -31,7 +31,7 @@ h1{font-size:clamp(2rem,8.4vw,2.75rem);margin-bottom:1rem}
 .hero .btn:hover{background:#cc2323}
 .micro{margin:1rem 0 0;font-size:.8125rem;line-height:1.6;max-width:30rem;opacity:.85}
 .hero__foto{position:relative;margin-top:1rem;aspect-ratio:4/5;max-height:40rem;width:100%}
-.hero__foto img{width:100%;height:100%;object-fit:cover;object-position:50% 12%}
+.hero__foto img{width:100%;height:100%;object-fit:cover;object-position:100% 0}
 .hero__foto::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,var(--vinho) 0,rgba(83,3,11,0) 28%)}
 
 @media (min-width:900px){
@@ -40,9 +40,9 @@ h1{font-size:clamp(2rem,8.4vw,2.75rem);margin-bottom:1rem}
   h1{font-size:clamp(2.5rem,4.1vw,3.6rem);margin-bottom:1.5rem}
   .hero__lead{font-size:1.1875rem;max-width:33rem}
   .hero__com{max-width:31rem}
-  .hero__foto{position:absolute;inset:0 0 0 auto;width:50%;height:100%;max-height:none;aspect-ratio:auto;margin:0}
-  .hero__foto img{object-position:50% 18%}
-  .hero__foto::after{background:linear-gradient(90deg,var(--vinho) 0,rgba(83,3,11,.55) 18%,rgba(83,3,11,0) 48%)}
+  .hero__foto{position:absolute;inset:0 0 0 auto;width:min(100%,90rem);height:100%;max-height:none;aspect-ratio:auto;margin:0}
+  .hero__foto img{object-position:100% 8%}
+  .hero__foto::after{background:linear-gradient(90deg,var(--vinho) 0,rgba(83,3,11,.35) 40%,rgba(83,3,11,0) 60%)}
 }
 
 /* Seção 2 */

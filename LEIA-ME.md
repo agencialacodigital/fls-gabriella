@@ -10,7 +10,7 @@ Falta: `politicaPrivacidade`.
 - A função grava nome, e-mail e telefone. `utm_source`, `utm_medium` e `utm_campaign` entram no contato novo do CRM. `utm_content` e `utm_term` só são usados quando o link tem `_alid` do FluxyZap. A URL de origem é enviada, mas a função não a grava.
 
 ## 3. Imagens (pasta `img/`)
-- `gabriella-hero-640.webp` e `gabriella-hero-1066.webp`: abertura (1066 x 1410).
+- `gabriella-hero-fundo.webp`: fundo da abertura (1536 x 1024, pessoa à direita e área livre à esquerda).
 - `gabriella-sobre-640.webp` e `gabriella-sobre-1066.webp`: apresentação (1066 x 1333).
 
 Para trocar, mantenha os nomes e as proporções.
