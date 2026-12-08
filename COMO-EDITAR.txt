@@ -1,0 +1,19 @@
+COMO EDITAR A PÁGINA
+
+LINKS: abra script.js e preencha o objeto CONFIG, no topo do arquivo.
+Banner ou link sem endereço fica escondido. Para revisar os pendentes, use mostrarPendentes: true.
+Ao trocar um link já existente, atualize também o href no index.html (vale se o JavaScript falhar).
+
+FOTOS: coloque o novo arquivo em assets/img/ e use o mesmo nome do antigo.
+  gabriella-hero.webp          foto de abertura (1120 x 550, fundo claro)
+  banner-aulas.webp            banner da aula ao vivo (1440 x 480)
+  banner-voz-lider.webp        banner do curso (1440 x 480)
+  banner-mentoria.webp         banner da mentoria (1440 x 480)
+  banner-consultoria.webp      banner da consultoria (1440 x 480)
+  banner-palestras.webp        banner de palestras (1440 x 480)
+  gabriella-diagnostico.webp   foto do banner de diagnóstico (720 x 720)
+  gabriella-bio.webp           foto da biografia (720 x 900)
+
+LOGO PESSOAL: salve em assets/img/ e informe o caminho em CONFIG.imagens.logo.
+
+PUBLICAÇÃO: envie a pasta inteira para a hospedagem. O index.html é a página.
